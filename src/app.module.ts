@@ -1,6 +1,6 @@
 import { Module } from '@nestjs/common';
 import { AppController } from './app.controller.ts';
-import { AppService } from './app.service.js';
+import { AppService } from './app.service.ts';
 import { AdminModule } from './admin/admin.module.ts';
 import { BusinessModule } from './business/business.module.ts';
 import { UsersModule } from './users/users.module.ts';
